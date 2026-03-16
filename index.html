@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Королевские бани — первая премиальная общественная баня Астаны. Дровяная парная, хамам, бассейн, ресторан, массаж, ВИП-баня. ул. Акарыс 34/1.">
+<title>Королевские бани · Монша · Астана</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Raleway:wght@300;400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ═══ HEADER ═══ -->
+<header class="header" id="header">
+  <a href="#hero" class="header-logo">
+    <img src="assets/logo.svg" alt="" style="width: 24px; height: auto; filter: drop-shadow(0 0 4px rgba(212,179,115,0.3))"> Королевские бани
+  </a>
+  <nav class="header-nav" id="nav">
+    <a href="#about">О нас</a>
+    <a href="#zones">Зоны</a>
+    <a href="#how">Как это работает</a>
+    <a href="#pricing">Тарифы</a>
+    <a href="#booking">Бронирование</a>
+    <a href="#contacts">Контакты</a>
+  </nav>
+  <button class="menu-toggle" id="menuToggle" aria-label="Меню">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero" id="hero">
+  <div class="hero-bg"></div>
+  
+  <!-- Canvas steam — performant GPU layer -->
+  <canvas class="hero-steam-canvas" id="heroSteamCanvas"></canvas>
+  
+  <!-- Vignette overlay for depth -->
+  <div class="hero-vignette"></div>
+
+  <!-- Animated glow pulse behind logo -->
+  <div class="hero-glow"></div>
+
+  <div class="hero-content">
+    <img class="hero-crown" src="assets/logo.svg" alt="Корона Королевских бань">
+    <h2 class="hero-tagline">БАНЯ, В КОТОРУЮ ВОЗВРАЩАЮТСЯ.</h2>
+    <a href="#booking" class="hero-cta">Забронировать</a>
+    <!-- Scroll-down indicator with animated chevron -->
+    <div class="scroll-hint" id="scrollHint">
+      <span class="scroll-hint-text">листайте</span>
+      <div class="scroll-hint-chevrons">
+        <svg class="scroll-chevron" viewBox="0 0 24 12"><polyline points="2 2 12 10 22 2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <svg class="scroll-chevron" viewBox="0 0 24 12"><polyline points="2 2 12 10 22 2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Side steam overlay that shows during scrolling -->
+<div class="scroll-steam scroll-steam--left" id="scrollSteamLeft"></div>
+<div class="scroll-steam scroll-steam--right" id="scrollSteamRight"></div>
+
+<!-- ═══ ABOUT ═══ -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="reveal">
+      <h2 class="section-title">О нас</h2>
+      <div class="divider"></div>
+      <p class="about-text">
+        Первая премиальная общественная баня Астаны. Полный ритуал — от дровяной парной 
+        до хамама — в пространстве, где каждая деталь продумана для вашего комфорта 
+        и восстановления. Раздельные мужская и женская секции с&nbsp;идентичным набором зон.
+      </p>
+      <div class="about-stats">
+        <div class="about-stat">
+          <div class="about-stat-number">120</div>
+          <div class="about-stat-label">гостей</div>
+        </div>
+        <div class="about-stat">
+          <div class="about-stat-number">3</div>
+          <div class="about-stat-label">этажа</div>
+        </div>
+        <div class="about-stat">
+          <div class="about-stat-number">8</div>
+          <div class="about-stat-label">зон</div>
+        </div>
+        <div class="about-stat">
+          <div class="about-stat-number">2</div>
+          <div class="about-stat-label">секции</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ ZONES ═══ -->
+<section class="zones" id="zones">
+  <div class="container">
+    <div class="reveal">
+      <h2 class="section-title">Зоны</h2>
+      <div class="divider"></div>
+      <p class="section-subtitle">Всё в одном пространстве</p>
+    </div>
+    <div class="carousel-wrap" data-carousel="zones">
+      <div class="zones-grid">
+        <div class="zone-card reveal">
+          <span class="zone-icon">🔥</span>
+          <div class="zone-name">Парная</div>
+          <div class="zone-desc">Классическая дровяная парная с берёзовыми вениками и мягким паром</div>
+        </div>
+        <div class="zone-card reveal">
+          <span class="zone-icon">🌿</span>
+          <div class="zone-name">Хамам</div>
+          <div class="zone-desc">Турецкая баня с мраморными лежаками и влажным ароматным паром</div>
+        </div>
+        <div class="zone-card reveal">
+          <span class="zone-icon">💧</span>
+          <div class="zone-name">Бассейн</div>
+          <div class="zone-desc">Контрастный бассейн для восстановления после парной</div>
+        </div>
+        <div class="zone-card reveal">
+          <span class="zone-icon">☕</span>
+          <div class="zone-name">Комната отдыха</div>
+          <div class="zone-desc">Зона релаксации с мягкими лежаками и приглушённым светом</div>
+        </div>
+        <div class="zone-card reveal">
+          <span class="zone-icon">🍽️</span>
+          <div class="zone-name">Ресторан</div>
+          <div class="zone-desc">Полноценная кухня — от лёгких закусок до блюд на мангале</div>
+        </div>
+        <div class="zone-card reveal">
+          <span class="zone-icon">🥂</span>
+          <div class="zone-name">Бар</div>
+          <div class="zone-desc">Прохладительные напитки, фреши, чай и авторские коктейли</div>
+        </div>
+        <div class="zone-card reveal">
+          <span class="zone-icon">💆</span>
+          <div class="zone-name">Массажная</div>
+          <div class="zone-desc">Оздоровительный массаж от профессиональных мастеров</div>
+        </div>
+        <div class="zone-card reveal">
+          <span class="zone-icon">👑</span>
+          <div class="zone-name">ВИП-баня</div>
+          <div class="zone-desc">Приватная зона с отдельной парной, комнатой отдыха и обслуживанием</div>
+        </div>
+      </div>
+      <div class="carousel-dots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ HOW IT WORKS ═══ -->
+<section class="how" id="how">
+  <div class="container">
+    <div class="reveal">
+      <h2 class="section-title">Как это работает</h2>
+      <div class="divider"></div>
+      <p class="section-subtitle">Безналичный формат — один браслет на все зоны</p>
+    </div>
+    <div class="carousel-wrap" data-carousel="steps">
+      <div class="steps reveal">
+        <div class="step">
+          <div class="step-number">1</div>
+          <div class="step-connector"></div>
+          <div class="step-title">RFID-браслет</div>
+          <div class="step-text">На входе получаете водонепроницаемый браслет и&nbsp;персональный шкафчик</div>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <div class="step-connector"></div>
+          <div class="step-title">Пользуйтесь</div>
+          <div class="step-text">Все зоны, ресторан, бар и массаж — расходы записываются на браслет</div>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <div class="step-connector"></div>
+          <div class="step-title">Единый счёт</div>
+          <div class="step-text">На выходе оплачиваете одним чеком — наличными или картой</div>
+        </div>
+      </div>
+      <div class="carousel-dots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PRICING ═══ -->
+<section class="pricing" id="pricing">
+  <div class="container">
+    <div class="reveal">
+      <h2 class="section-title">Тарифы</h2>
+      <div class="divider"></div>
+      <p class="section-subtitle">Выберите свой формат отдыха</p>
+    </div>
+    <div class="carousel-wrap" data-carousel="pricing">
+      <div class="pricing-grid reveal">
+        <div class="price-card">
+          <div class="price-name">Стандарт</div>
+          <div class="price-amount">—<small>цена уточняется</small></div>
+          <ul class="price-features">
+            <li>Парная · Хамам · Бассейн</li>
+            <li>Комната отдыха</li>
+            <li>Шкафчик + полотенце</li>
+            <li>Простыня + тапочки</li>
+          </ul>
+          <a href="#contacts" class="price-cta">Узнать цену</a>
+        </div>
+        <div class="price-card featured">
+          <div class="price-badge">Популярный</div>
+          <div class="price-name">Комфорт</div>
+          <div class="price-amount">—<small>цена уточняется</small></div>
+          <ul class="price-features">
+            <li>Всё из «Стандарта»</li>
+            <li>Халат + банная шапка</li>
+            <li>Чай или прохладительный напиток</li>
+            <li>Скидка на массаж 10%</li>
+          </ul>
+          <a href="#contacts" class="price-cta">Узнать цену</a>
+        </div>
+        <div class="price-card">
+          <div class="price-name">ВИП</div>
+          <div class="price-amount">—<small>цена уточняется</small></div>
+          <ul class="price-features">
+            <li>Приватная ВИП-зона</li>
+            <li>Персональное обслуживание</li>
+            <li>Халат + весь комплект</li>
+            <li>Чай, фрукты, закуски</li>
+          </ul>
+          <a href="#contacts" class="price-cta">Узнать цену</a>
+        </div>
+      </div>
+      <div class="carousel-dots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ BOOKING ═══ -->
+<section class="booking" id="booking">
+  <div class="container">
+    <div class="reveal">
+      <h2 class="section-title">Бронирование</h2>
+      <div class="divider"></div>
+      <p class="section-subtitle">Забронируйте визит заранее</p>
+    </div>
+    <div class="booking-wrapper reveal">
+      <form class="booking-form" id="bookingForm" novalidate>
+        <div class="booking-row">
+          <div class="booking-field">
+            <label class="booking-label">Имя</label>
+            <input type="text" class="booking-input" id="bookingName" placeholder="Ваше имя" required>
+          </div>
+          <div class="booking-field">
+            <label class="booking-label">Телефон</label>
+            <input type="tel" class="booking-input" id="bookingPhone" placeholder="+7 (___) ___-__-__" required>
+          </div>
+        </div>
+        <div class="booking-row">
+          <div class="booking-field">
+            <label class="booking-label">Дата визита</label>
+            <input type="date" class="booking-input" id="bookingDate" required>
+          </div>
+          <div class="booking-field">
+            <label class="booking-label">Количество гостей</label>
+            <select class="booking-input" id="bookingGuests">
+              <option>1 гость</option>
+              <option selected>2 гостя</option>
+              <option>3 гостя</option>
+              <option>4 гостя</option>
+              <option>5+ гостей</option>
+            </select>
+          </div>
+        </div>
+        <div class="booking-row">
+          <div class="booking-field">
+            <label class="booking-label">Тариф</label>
+            <select class="booking-input" id="bookingTariff">
+              <option>Стандарт</option>
+              <option>Комфорт</option>
+              <option>ВИП</option>
+            </select>
+          </div>
+          <div class="booking-field">
+            <label class="booking-label">Секция</label>
+            <select class="booking-input" id="bookingSection">
+              <option>Мужская</option>
+              <option>Женская</option>
+            </select>
+          </div>
+        </div>
+        <div class="booking-field booking-field-full">
+          <label class="booking-label">Пожелания</label>
+          <textarea class="booking-input booking-textarea" id="bookingNotes" placeholder="Дополнительные пожелания (необязательно)"></textarea>
+        </div>
+        <button type="submit" class="booking-submit" id="bookingSubmit">Отправить заявку</button>
+        <div class="booking-success" id="bookingSuccess">
+          <span class="booking-success-icon">✓</span>
+          <span>Заявка отправлена! Мы свяжемся с вами для подтверждения.</span>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CONTACTS ═══ -->
+<section class="contacts" id="contacts">
+  <div class="container">
+    <div class="reveal">
+      <h2 class="section-title">Контакты</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="contacts-grid reveal">
+      <div class="contact-info">
+        <h3>Приходите к нам</h3>
+        <div class="contact-item">
+          <div class="contact-label">Адрес</div>
+          <div class="contact-value">ул. Акарыс 34/1, Астана, Казахстан</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Телефон</div>
+          <div class="contact-value">+7 (7172) ___-__-__</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-label">Часы работы</div>
+          <div class="contact-value">Ежедневно · уточняется</div>
+        </div>
+        <div class="contact-socials">
+          <a href="#" class="social-btn">💬 WhatsApp</a>
+          <a href="#" class="social-btn">📸 Instagram</a>
+          <a href="#" class="social-btn">📍 2GIS</a>
+        </div>
+      </div>
+      <div class="map-placeholder">
+        <div class="map-pin">📍</div>
+        <div class="map-text">ул. Акарыс 34/1, Астана</div>
+        <div class="map-text" style="font-size:0.7rem; opacity:0.5;">Карта скоро появится</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer class="footer">
+  <div class="footer-socials">
+    <a href="#">WhatsApp</a>
+    <a href="#">Instagram</a>
+    <a href="#">2GIS</a>
+    <a href="#">Telegram</a>
+  </div>
+  <div class="footer-logo"><img src="assets/logo.svg" alt="" style="width: 20px; height: auto; display: inline-block; vertical-align: middle; margin-right: 0.4rem; filter: drop-shadow(0 0 4px rgba(212,179,115,0.3))">Королевские бани</div>
+  <div class="footer-copy">© 2026 Королевские бани. Все права защищены.</div>
+</footer>
+
+
+<script src="js/main.js"></script>
+</body>
+</html>
